@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dhleodp123_pixel.twa",
+        "sha256_cert_fingerprints": ["E1:C8:A0:DD:E4:E7:72:8B:90:F7:29:34:D5:6D:B2:63:1C:EB:A8:93:2D:69:94:A7:0B:CD:2A:70:6F:AF:F9:A8"]
+      }
+    }]
